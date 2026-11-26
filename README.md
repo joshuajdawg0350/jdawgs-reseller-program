@@ -14,4 +14,4 @@ Games: https://jdawgsindustries.com/games/
 
 No ads. We never sell your information.
 
-© J-Dawgs Industries
+© J-Dawgs Industries LLC
